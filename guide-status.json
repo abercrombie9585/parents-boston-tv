@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-11-30T15:49:25.409082+00:00",
-  "programmes": 14495,
+  "updated_utc": "2026-12-01T07:03:37.804781+00:00",
+  "programmes": 8672,
   "groups": {
     "Massachusetts": {
       "entries": 20,
@@ -16,10 +16,10 @@
     },
     "XUMO": {
       "entries": 389,
-      "with_future_listings": 304
+      "with_future_listings": 302
     }
   },
-  "latest_programme_end": "20261202031600 +0000",
+  "latest_programme_end": "20261202190000 +0000",
   "source_errors": [],
   "uncovered": [
     {
@@ -763,6 +763,10 @@
       "group": "XUMO🇺🇸: Crime TV"
     },
     {
+      "name": "Gravitas Movies",
+      "group": "XUMO🇺🇸: Movies"
+    },
+    {
       "name": "HerSphere by Lionsgate",
       "group": "XUMO🇺🇸: Movies"
     },
@@ -812,6 +816,10 @@
     },
     {
       "name": "Designated Survivor",
+      "group": "XUMO🇺🇸: Action & Drama"
+    },
+    {
+      "name": "Demand Africa",
       "group": "XUMO🇺🇸: Action & Drama"
     },
     {
