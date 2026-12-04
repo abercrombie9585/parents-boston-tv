@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-04T15:06:42.407913+00:00",
-  "programmes": 14842,
+  "updated_utc": "2026-12-04T22:37:47.841683+00:00",
+  "programmes": 11957,
   "groups": {
     "Massachusetts": {
       "entries": 20,
@@ -8,7 +8,7 @@
     },
     "LocalNow": {
       "entries": 447,
-      "with_future_listings": 408
+      "with_future_listings": 409
     },
     "FreeLiveSports": {
       "entries": 125,
@@ -19,7 +19,7 @@
       "with_future_listings": 304
     }
   },
-  "latest_programme_end": "20261206045152 +0000",
+  "latest_programme_end": "20261206120027 +0000",
   "source_errors": [],
   "uncovered": [
     {
@@ -228,10 +228,6 @@
     },
     {
       "name": "WSYM FOX47 News Lansing",
-      "group": "LocalNow🇺🇸: More Cities"
-    },
-    {
-      "name": "Erie News Now",
       "group": "LocalNow🇺🇸: More Cities"
     },
     {
