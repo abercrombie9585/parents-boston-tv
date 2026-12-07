@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-07T03:37:56.075339+00:00",
-  "programmes": 10042,
+  "updated_utc": "2026-12-07T15:48:21.063265+00:00",
+  "programmes": 14609,
   "groups": {
     "Massachusetts": {
       "entries": 20,
@@ -19,7 +19,7 @@
       "with_future_listings": 304
     }
   },
-  "latest_programme_end": "20261208044300 +0000",
+  "latest_programme_end": "20261209042100 +0000",
   "source_errors": [],
   "uncovered": [
     {
